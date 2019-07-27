@@ -23,7 +23,7 @@ Shows an Alert View with a button.
 ## MsgYesNo
 `MsgYesNo( cMesg, [cTitle] )`
 
-**Returns BOOL** yes has been pressed.
+**Returns `BOOL`** yes has been pressed.
 
 Shows an Alert View with yes and no actions. 
 
