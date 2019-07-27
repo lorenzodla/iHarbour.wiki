@@ -58,3 +58,15 @@ Shows a button on the view.
 * `width`: (par) Width of the button.
 * `height`: (par) Height of the button.
 * `rounded`: (par) Pixels for rounded corners [optional].
+
+## CreateLabel
+`CreateLabel( text, x, y, width, height, [align] )`
+
+Shows a label on the view.
+
+* `text`: (String) Text of the label.
+* `x`: (par) x position on the view.
+* `y`: (par) y position on the view.
+* `width`: (par) Width of the label.
+* `height`: (par) Height of the label.
+* `align`: (par) Alignment of the text (1-left, 2-center, 3-right, 4-justified) [optional].
