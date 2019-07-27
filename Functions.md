@@ -3,7 +3,7 @@
 
 Logs to console.
 
-* `mesg`: String with the message to log.
+* `mesg`: (String) Message to log.
 
 ## SysRefresh
 
@@ -17,8 +17,8 @@ Quits the app.
 
 Shows an Alert View with a button.
 
-* `cMesg`: String with the content of the message.
-* `cTitle`: String with the content of the title (optional).
+* `cMesg`: (String) Content of the message.
+* `cTitle`: (String) Content of the title [optional].
 
 ## MsgYesNo
 `MsgYesNo( cMesg, [cTitle] )`
@@ -27,33 +27,33 @@ Shows an Alert View with a button.
 
 Shows an Alert View with yes and no actions. 
 
-* `cMesg`: String with the content of the message.
-* `cTitle`: String with the content of the title (optional).
+* `cMesg`: (String) Content of the message.
+* `cTitle`: (String) Content of the title [optional].
 
 ## SetBkColor
 `SetBkColor( red, green, blue, alpha )`
 
 Changes the background color of the view.
 
-* `red`: Value of red up to 255.
-* `green`: Value of green up to 255.
-* `blue`: Value of blue up to 255.
-* `alpha`: Value of opacity up to 100.
+* `red`: (par) Value of red up to 255.
+* `green`: (par) Value of green up to 255.
+* `blue`: (par) Value of blue up to 255.
+* `alpha`: (par) Value of opacity up to 100.
 
 ## SetStatusBar
 `SetStatusBar( style )`
 
 Changes the status bar to light or default.
 
-* `style`: If 1, sets status bar to light.
+* `style`: (par) If 1, sets status bar to light.
 
 ## CreateButton
 `CreateButton( title, x, y, width, height )`
 
 Shows a button on the view.
 
-* `title`: String with title of the button.
-* `x`: x position on the view.
-* `y`: y position on the view.
-* `width`: Width of the button.
-* `height`: Height of the button.
+* `title`: (String) Title of the button.
+* `x`: (par) x position on the view.
+* `y`: (par) y position on the view.
+* `width`: (par) Width of the button.
+* `height`: (par) Height of the button.
