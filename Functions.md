@@ -48,7 +48,7 @@ Changes the status bar to light or default.
 * `style`: (par) If 1, sets status bar to light.
 
 ## CreateButton
-`CreateButton( title, x, y, width, height )`
+`CreateButton( title, x, y, width, height, [rounded] )`
 
 Shows a button on the view.
 
@@ -57,3 +57,4 @@ Shows a button on the view.
 * `y`: (par) y position on the view.
 * `width`: (par) Width of the button.
 * `height`: (par) Height of the button.
+* `rounded`: (par) Pixels for rounded corners [optional].
