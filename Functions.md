@@ -6,6 +6,7 @@ Logs to console.
 * `mesg`: (String) Message to log.
 
 ## SysRefresh
+`SysRefresh()`
 
 Process pending system msgs while in modal state
 
