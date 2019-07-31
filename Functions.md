@@ -10,7 +10,7 @@ Logs to console.
 Process pending system msgs while in modal state
 
 ## Exit
-`Exit`
+`Exit()`
 
 Quits the app.
 
