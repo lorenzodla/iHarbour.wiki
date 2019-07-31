@@ -7,6 +7,8 @@ Logs to console.
 
 ## SysRefresh
 
+Process pending system msgs while in modal state
+
 ## Exit
 `Exit`
 
