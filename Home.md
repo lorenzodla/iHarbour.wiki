@@ -1,5 +1,4 @@
-Welcome to the iHarbour wiki!
+[object setValue:@"propertyValue" forKey:@"propertyName"]
 
-Here you will find all the needed documentation for using iHarbour in your project.
+https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/KeyValueCoding/index.html
 
-Please file any issue with suggestions and questions.
